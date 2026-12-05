@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Ankur Rathore - Android and web development" width="100%" />
+  <img src="./profile-banner.svg" alt="Ankur Rathore - Android and web development" width="100%" />
   <p><strong>Student at Krishna Institute of Technology, Kanpur</strong></p>
   <p>Building Android and web projects with a current focus on practical AI tools.</p>
 </div>
@@ -24,9 +24,9 @@ I'm Ankur Rathore, a student at Krishna Institute of Technology in Kanpur. I bui
 [GitHub profile](https://github.com/rathourankur021-afk) · [Nitya](https://github.com/rathourankur021-afk/NItya) · [Notivaa](https://github.com/rathourankur021-afk/notivaa-main)
 
 <div align="center">
-  <img src="./assets/profile-avatar.png" alt="Neon rim-lit portrait of Ankur Rathore" width="190" />
+  <img src="./profile-avatar.png" alt="Neon rim-lit portrait of Ankur Rathore" width="190" />
 </div>
 
 <div align="center">
-  <img src="./assets/portrait-duo.png" alt="Two neon rim-lit portraits of Ankur Rathore, including a pose pointing to the right" width="100%" />
+  <img src="./portrait-duo.png" alt="Two neon rim-lit portraits of Ankur Rathore, including a pose pointing to the right" width="100%" />
 </div>
