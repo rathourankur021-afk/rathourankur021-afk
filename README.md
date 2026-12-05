@@ -10,10 +10,30 @@ I'm Ankur Rathore, a student at Krishna Institute of Technology in Kanpur. I bui
 
 ## Featured projects
 
-| Project | What it is |
-| --- | --- |
-| [Nitya](https://github.com/rathourankur021-afk/NItya) | A Kotlin Android assistant with local SmolLM2-360M, Gemini support, secure authentication, Firestore, and Play Integrity. The project also describes a foundation for voice, memory, and device assistance. |
-| [Notivaa](https://github.com/rathourankur021-afk/notivaa-main) | A web project using JavaScript, PHP, HTML, and CSS, with a Python sitemap script. |
+<table>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <img src="./portrait-duo.png?v=2" alt="Ankur Rathore in two neon rim-lit portraits, with one pose pointing right" width="100%" />
+    </td>
+    <td width="64%" valign="middle">
+      <h3><a href="https://github.com/rathourankur021-afk/NItya">Nitya</a></h3>
+      <p>A Kotlin Android personal assistant with local SmolLM2-360M, Gemini support, secure authentication, Firestore, and Play Integrity. The project also describes a foundation for voice, memory, and device assistance.</p>
+      <p><code>Kotlin</code> · <code>Android</code> · <code>SmolLM2-360M</code> · <code>Gemini</code> · <code>Firestore</code></p>
+      <p><a href="https://github.com/rathourankur021-afk/NItya">View Nitya on GitHub</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <img src="./profile-avatar.png?v=2" alt="Ankur Rathore neon rim-lit profile portrait" width="72%" />
+    </td>
+    <td width="64%" valign="middle">
+      <h3><a href="https://github.com/rathourankur021-afk/notivaa-main">Notivaa</a></h3>
+      <p>A web project built with JavaScript, PHP, HTML, and CSS, with a Python sitemap script.</p>
+      <p><code>JavaScript</code> · <code>PHP</code> · <code>HTML</code> · <code>CSS</code> · <code>Python</code></p>
+      <p><a href="https://github.com/rathourankur021-afk/notivaa-main">View Notivaa on GitHub</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Languages in my public repositories
 
@@ -22,11 +42,3 @@ I'm Ankur Rathore, a student at Krishna Institute of Technology in Kanpur. I bui
 ## Connect
 
 [GitHub profile](https://github.com/rathourankur021-afk) · [Nitya](https://github.com/rathourankur021-afk/NItya) · [Notivaa](https://github.com/rathourankur021-afk/notivaa-main)
-
-<div align="center">
-  <img src="./profile-avatar.png" alt="Neon rim-lit portrait of Ankur Rathore" width="190" />
-</div>
-
-<div align="center">
-  <img src="./portrait-duo.png" alt="Two neon rim-lit portraits of Ankur Rathore, including a pose pointing to the right" width="100%" />
-</div>
