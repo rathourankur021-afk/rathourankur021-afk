@@ -25,3 +25,7 @@ I'm Ankur Rathore, a student at Krishna Institute of Technology in Kanpur. I bui
 Kotlin, Android, JavaScript, PHP, HTML, CSS, Python, Gemini, and Firestore.
 
 </details>
+
+<div align="center">
+  <img src="./assets/neon-kitten.gif?v=1" alt="Animated neon kitten blinking as violet and pink bubbles float upward" width="190" />
+</div>
